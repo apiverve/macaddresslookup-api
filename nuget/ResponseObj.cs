@@ -47,6 +47,12 @@ namespace APIVerve.API.MACAddressLookup
         [JsonProperty("formats")]
         public Formats Formats { get; set; }
 
+        [JsonProperty("assignmentBlock")]
+        public string AssignmentBlock { get; set; }
+
+        [JsonProperty("assignmentPrefix")]
+        public string AssignmentPrefix { get; set; }
+
         [JsonProperty("addressing")]
         public Addressing Addressing { get; set; }
     }
