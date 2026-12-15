@@ -25,12 +25,14 @@ declare module '@apiverve/macaddresslookup' {
 
 
   interface MACAddressLookupData {
-      mac:        null | string;
-      isValid:    boolean | null;
-      vendor:     null | string;
-      oui:        null | string;
-      formats:    Formats;
-      addressing: Addressing;
+      mac:              null | string;
+      isValid:          boolean | null;
+      vendor:           null | string;
+      oui:              null | string;
+      formats:          Formats;
+      assignmentBlock:  null | string;
+      assignmentPrefix: null | string;
+      addressing:       Addressing;
   }
   
   interface Addressing {
