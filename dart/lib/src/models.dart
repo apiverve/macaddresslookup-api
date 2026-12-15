@@ -61,6 +61,8 @@ class MacaddresslookupData {
   String? vendor;
   String? oui;
   MacaddresslookupDataFormats? formats;
+  String? assignmentBlock;
+  String? assignmentPrefix;
   MacaddresslookupDataAddressing? addressing;
 
   MacaddresslookupData({
@@ -69,6 +71,8 @@ class MacaddresslookupData {
     this.vendor,
     this.oui,
     this.formats,
+    this.assignmentBlock,
+    this.assignmentPrefix,
     this.addressing,
   });
 
@@ -78,6 +82,8 @@ class MacaddresslookupData {
       vendor: json['vendor'],
       oui: json['oui'],
       formats: json['formats'] != null ? MacaddresslookupDataFormats.fromJson(json['formats']) : null,
+      assignmentBlock: json['assignmentBlock'],
+      assignmentPrefix: json['assignmentPrefix'],
       addressing: json['addressing'] != null ? MacaddresslookupDataAddressing.fromJson(json['addressing']) : null,
     );
 }

@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_macaddresslookup: ^1.2.7
+  apiverve_macaddresslookup: ^1.2.8
 ```
 
 Then run:
@@ -63,6 +63,8 @@ void main() async {
       "dot": "00B0.D063.C226",
       "raw": "00B0D063C226"
     },
+    "assignmentBlock": "MA-L",
+    "assignmentPrefix": "00B0D0",
     "addressing": {
       "castType": "unicast",
       "isMulticast": false,
