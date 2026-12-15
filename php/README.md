@@ -82,6 +82,8 @@ $client = new Client(
       "dot": "00B0.D063.C226",
       "raw": "00B0D063C226"
     },
+    "assignmentBlock": "MA-L",
+    "assignmentPrefix": "00B0D0",
     "addressing": {
       "castType": "unicast",
       "isMulticast": false,
